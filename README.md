@@ -14,6 +14,6 @@
 🎓 M.Sc. Data Science student  
 🤖 Currently focusing on AI Engineering & Automation
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DEIN_USERNAME&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DEIN_USERNAME&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=edemal&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=edemal&layout=compact)
 
